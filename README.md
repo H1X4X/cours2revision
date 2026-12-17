@@ -15,7 +15,6 @@ examens blancs chronométrés, flashcards, corrigés reliés aux diapositives).
 ```
 index.html        Site vitrine complet (CSS et JS inclus, aucune dépendance)
 assets/           Captures de la démo Réseau Pro
-PROSPECTION.md    Kit de prospection : cibles, e-mails, DM, relances, objections
 sitemap.xml       Pour les moteurs de recherche
 robots.txt
 ```
